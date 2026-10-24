@@ -2,9 +2,9 @@
 <h3 align="center">A passionate software developer from Kenya</h3>
 <img align='right' width='400' src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif" alt="me.png"/>
 
-- 🔭 I’m currently working on **A house renting platform**
+- 🔭 I’m currently working on **A ticketing platform**
 
-- 🌱 I’m currently learning **C++**
+- 🌱 I’m currently learning **DevOps**
 
 - 🤝 I’m looking for help with **mobile development**
 
