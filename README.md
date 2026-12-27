@@ -33,8 +33,8 @@ Frontend-strong full-stack developer in **Nairobi, Kenya**. I build React and Ty
 
 | Project | What it does | Built with |
 | --- | --- | --- |
-| **[Nexus](LINK)** | AI legal assistant for Kenya's Access to Information Act. Cites the exact section for every answer and refuses when the law doesn't cover a question. 26 of 27 test questions right or honestly refused. | React, Node/Express, RAG, Groq, Docker |
-| **[SpeakVero](LINK)** | AI English voice tutor on Google Play, with real-time voice, adaptive silence detection and streamed AI speech | React Native, Expo, TypeScript, Kotlin, WebSockets |
+| **[Nexus](https://github.com/Ezra-code/Nexus)** | AI legal assistant for Kenya's Access to Information Act. Cites the exact section for every answer and refuses when the law doesn't cover a question. 26 of 27 test questions right or honestly refused. | React, Node/Express, RAG, Groq, Docker |
+| **[SpeakVero](https://play.google.com/store/apps/details?id=app.speakvero.mobile&pcampaignid=web_share)** | AI English voice tutor on Google Play, with real-time voice, adaptive silence detection and streamed AI speech | React Native, Expo, TypeScript, Kotlin, WebSockets |
 | **[Pollyglot](https://superb-sprinkles-93d748.netlify.app/)** | AI translator | JavaScript, Express, Claude API |
 | **[Chef Claude](https://chef-claude-six-gules.vercel.app/)** | Turns a list of ingredients into a recipe | React, Express, OpenAI API |
 
